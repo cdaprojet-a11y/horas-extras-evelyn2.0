@@ -1,0 +1,23 @@
+{
+  "name": "Horas Extras - Evelyn",
+  "short_name": "Horas Extras",
+  "description": "Control de horas extras para Evelyn",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffeef5",
+  "theme_color": "#ff6b9d",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/icon-512.png", 
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
